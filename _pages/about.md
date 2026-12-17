@@ -12,6 +12,10 @@ redirect_from:
 
 ---
 
+{% include_relative includes/highlights.md %}
+
+---
+
 {% include_relative includes/news.md %}
 
 ---

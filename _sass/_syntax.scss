@@ -43,6 +43,11 @@ div.highlighter-rouge, figure.highlight {
   border-radius: 0;
 }
 
+/* IACR flagship conference badge (Crypto/Eurocrypt/Asiacrypt) */
+.highlighter-rouge.iacr {
+  background-color: #b8860b;
+}
+
 .highlight table td { padding: 5px; }
 .highlight table pre { margin: 0; }
 

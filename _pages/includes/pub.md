@@ -9,9 +9,9 @@
 
 - **2026**
 
-  - ``Asiacrypt 2026`` [Finite-Precision Error Analysis of Cryptanalytic Model Extraction](https://link.springer.com/chapter/10.1007/978-3-032-45182-8_18), International Conference on the Theory and Application of Cryptology and Information Security, Duo Xu, **<font color=DarkBlue>Liu Zhang</font>**, Zilong Wang.(Co-first author, Co-corresponding author)
+  - ``Asiacrypt 2026``{:.iacr} [Finite-Precision Error Analysis of Cryptanalytic Model Extraction](https://link.springer.com/chapter/10.1007/978-3-032-45182-8_18), International Conference on the Theory and Application of Cryptology and Information Security, Duo Xu, **<font color=DarkBlue>Liu Zhang</font>**, Zilong Wang.(Co-first author, Co-corresponding author)
 
-  - ``Eurocrypt 2026`` [Neural-inspired Advances in Integral Cryptanalysis](https://link.springer.com/chapter/10.1007/978-3-032-25333-0_16), Annual International Conference on the Theory and Applications of Cryptographic Techniques, **<font color=DarkBlue>Liu Zhang</font>**, Yiran Yao, Danping Shi, Dongchen Chai, Jian Guo, Zilong Wang.
+  - ``Eurocrypt 2026``{:.iacr} [Neural-inspired Advances in Integral Cryptanalysis](https://link.springer.com/chapter/10.1007/978-3-032-25333-0_16), Annual International Conference on the Theory and Applications of Cryptographic Techniques, **<font color=DarkBlue>Liu Zhang</font>**, Yiran Yao, Danping Shi, Dongchen Chai, Jian Guo, Zilong Wang.
 
 - **2025**
   - ``Inscrypt 2025`` [Exploring AI-Assisted Cryptanalytic Attacks on Multisets](https://link.springer.com/chapter/10.1007/978-981-95-6206-0_23), International Conference on Information Security and Cryptology, Longxiang Wei, Hao Lei, Kai Hu, **<font color=DarkBlue>Liu Zhang</font>**, Meiqin Wang.
@@ -22,7 +22,7 @@
 
 - **2023**
   - ``FCS 2023`` [Improved Differential-neural Cryptanalysis for Round-reduced Simeck32/64](https://link.springer.com/article/10.1007/s11704-023-3261-z), Frontiers of Computer Science, **<font color=DarkBlue>Liu Zhang</font>**, Jinyu Lu, Zilong Wang, Chao Li.
-  - ``Asiacrypt 2023`` [More Insight on Deep Learning-aided Cryptanalysis](https://link.springer.com/chapter/10.1007/978-981-99-8727-6_15), International Conference on the Theory and Application of Cryptology and Information Security, Zhenzhen Bao, Jinyu Lu, Yiran Yao, **<font color=DarkBlue>Liu Zhang</font>**. (Sorted by last name, Co-corresponding author)
+  - ``Asiacrypt 2023``{:.iacr} [More Insight on Deep Learning-aided Cryptanalysis](https://link.springer.com/chapter/10.1007/978-981-99-8727-6_15), International Conference on the Theory and Application of Cryptology and Information Security, Zhenzhen Bao, Jinyu Lu, Yiran Yao, **<font color=DarkBlue>Liu Zhang</font>**. (Sorted by last name, Co-corresponding author)
   - ``IEICE 2023`` [Improving the Accuracy of Differential-Neural Distinguisher for DES, Chaskey, and PRESENT](https://search.ieice.org/bin/summary.php?id=e106-d_7_1240), IEICE TRANSACTIONS on Information and Systems, **<font color=DarkBlue>Liu Zhang</font>**, Zilong Wang, Yindong Chen.
 
 - **2019**

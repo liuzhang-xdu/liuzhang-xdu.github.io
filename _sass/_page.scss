@@ -77,6 +77,51 @@
     font-size: 1em;
   }
 
+  /* research highlights: paper cards */
+  .highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1em;
+    margin-bottom: 1.5em;
+  }
+  .highlight-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1em 1.1em;
+    background: #fff;
+    border: 1px solid $border-color;
+    border-top: 3px solid $link-color;
+    border-radius: 6px;
+
+    h3 {
+      margin: 0.35em 0 0.5em;
+      font-size: 1em;
+      line-height: 1.3;
+      a { text-decoration: none; color: $text-color; }
+      a:hover { color: $link-color; }
+    }
+    p {
+      flex: 1;
+      margin: 0 0 0.8em;
+      font-size: 0.85em;
+      line-height: 1.5;
+      text-align: left;
+      color: #506173;
+    }
+  }
+  .highlight-venue {
+    font-size: 0.75em;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: $link-color;
+  }
+  .highlight-links a {
+    margin-right: 1em;
+    font-size: 0.8em;
+    font-weight: 650;
+  }
+
   /* invited talks: title in ink, venue/date muted, no justify */
   .talks {
     li {
