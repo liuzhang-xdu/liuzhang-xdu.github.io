@@ -6,7 +6,7 @@
   at Session 6: Information and AI Security, [ICAI 2026](https://icai-conf.com/), Hangzhou, China, September 30, 2026
 
 - **Neural-Inspired Advances in Integral Cryptanalysis**  
-  at the 4th Young Researchers Forum on Large Model Safety, together with the 11th Application Security Pioneer Forum, Singapore, April 29, 2026
+  at the 4th Young Researchers Forum on Large Model Safety, together with the 11th Application Security Pioneer Forum, Huawei Singapore, April 29, 2026
 
 ## 2025
 
