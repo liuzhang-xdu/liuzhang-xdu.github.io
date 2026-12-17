@@ -77,6 +77,30 @@
     font-size: 1em;
   }
 
+  /* invited talks: title in ink, venue/date muted, no justify */
+  .talks {
+    li {
+      text-align: left;
+      color: #506173;
+      margin-bottom: 0.9em;
+    }
+    li strong {
+      color: $text-color;
+    }
+    h2 {
+      font-size: 1.1em;
+      margin-top: 1.5em;
+    }
+  }
+
+  /* align both edges of body text */
+  p, li {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+  }
+
   /* paragraph indents */
   p {
     margin: 0 0 $indent-var;

@@ -138,11 +138,24 @@
 
 .author__bio {
   margin: 0;
+  font-size: 0.9em !important;
+  line-height: 1.4 !important;
+  color: #506173;
 
   @include breakpoint($large) {
     margin-top: 10px;
     margin-bottom: 20px;
   }
+}
+
+.author__interests {
+  white-space: normal;
+  margin-bottom: 1em;
+  padding-bottom: 0.8em;
+  border-bottom: 1px solid $border-color;
+  font-size: 0.85em;
+  line-height: 1.4;
+  color: #506173;
 }
 
 .author__urls-wrapper {
