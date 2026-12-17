@@ -17,7 +17,3 @@ redirect_from:
 ---
 
 {% include_relative includes/news.md %}
-
----
-
-{% include_relative includes/contact.md %}

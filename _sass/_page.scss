@@ -101,13 +101,34 @@
       a:hover { color: $link-color; }
     }
     p {
-      flex: 1;
-      margin: 0 0 0.8em;
+      margin: 0 0 0.6em;
       font-size: 0.85em;
       line-height: 1.5;
       text-align: left;
+      hyphens: manual;
+      -webkit-hyphens: manual;
       color: #506173;
     }
+  }
+  .highlight-figure {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 130px;
+    margin: -0.2em -0.3em 0.8em;
+    padding: 0.4em;
+    background: #fff;
+    border-bottom: 1px solid $border-color;
+
+    img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+  }
+  .highlight-card p.highlight-result {
+    font-weight: 650;
+    color: $text-color;
   }
   .highlight-venue {
     font-size: 0.75em;
@@ -115,6 +136,10 @@
     letter-spacing: 0.04em;
     text-transform: uppercase;
     color: $link-color;
+  }
+  .highlight-links {
+    margin-top: auto;
+    padding-top: 0.4em;
   }
   .highlight-links a {
     margin-right: 1em;
