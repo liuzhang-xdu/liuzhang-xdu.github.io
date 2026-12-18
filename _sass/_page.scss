@@ -143,6 +143,28 @@
     font-weight: 650;
   }
 
+  /* news: fixed-height box, older items reached by scrolling */
+  .news-scroll {
+    max-height: 21em; /* about 10 one-line items */
+    overflow-y: auto;
+    padding-right: 0.8em;
+
+    /* always-visible slim scrollbar (macOS hides the default one) */
+    &::-webkit-scrollbar { width: 6px; }
+    &::-webkit-scrollbar-track { background: transparent; }
+    &::-webkit-scrollbar-thumb {
+      background: $border-color;
+      border-radius: 3px;
+    }
+
+    ul { margin-top: 0; margin-bottom: 0; }
+
+    @media print {
+      max-height: none;
+      overflow: visible;
+    }
+  }
+
   /* invited talks: title in ink, venue/date muted, no justify */
   .talks {
     li {

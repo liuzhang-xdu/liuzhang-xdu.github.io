@@ -1,4 +1,4 @@
-# Research Highlights
+# Selected Publications
 
 <div class="highlights">
 
