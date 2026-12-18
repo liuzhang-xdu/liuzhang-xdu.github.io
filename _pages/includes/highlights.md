@@ -7,7 +7,7 @@
     <div class="highlight-body">
     <div class="highlight-venue">Eurocrypt 2026</div>
     <h3><a href="https://link.springer.com/chapter/10.1007/978-3-032-25333-0_16">Neural-Inspired Advances in Integral Cryptanalysis</a></h3>
-    <p>Neural networks spot integral properties that automated search misses; interpreting them sharpens classical attacks.</p>
+    <p>Neural networks reveal integral properties that automated search misses, sharpening classical attacks.</p>
     <div class="highlight-links">
       <a href="https://link.springer.com/chapter/10.1007/978-3-032-25333-0_16">Paper</a>
       <a href="https://eprint.iacr.org/2025/852">ePrint</a>
