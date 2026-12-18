@@ -40,6 +40,16 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
+/* enlarged figures: scale small SVGs up, white behind transparent areas */
+img.mfp-img {
+    width: 1200px;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    object-fit: contain;
+    background: #fff;
+}
+.mfp-image-holder .mfp-close { color: #333; padding-right: 14px; }
+
 .paper-box {
     display: flex;
     justify-content: left;

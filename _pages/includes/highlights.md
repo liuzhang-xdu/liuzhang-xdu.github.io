@@ -3,7 +3,7 @@
 <div class="highlights">
 
   <article class="highlight-card">
-    <a class="highlight-figure" href="https://link.springer.com/chapter/10.1007/978-3-032-25333-0_16"><img src="images/highlights/eurocrypt2026.svg" alt="Framework from neural feature extraction to automated integral cryptanalysis"></a>
+    <a class="highlight-figure image-popup" href="images/highlights/eurocrypt2026.svg"><img src="images/highlights/eurocrypt2026.svg" alt="Framework from neural feature extraction to automated integral cryptanalysis"></a>
     <div class="highlight-body">
     <div class="highlight-venue">Eurocrypt 2026</div>
     <h3><a href="https://link.springer.com/chapter/10.1007/978-3-032-25333-0_16">Neural-Inspired Advances in Integral Cryptanalysis</a></h3>
@@ -17,7 +17,7 @@
   </article>
 
   <article class="highlight-card">
-    <a class="highlight-figure" href="https://link.springer.com/chapter/10.1007/978-3-032-45182-8_18"><img src="images/highlights/asiacrypt2026.png" alt="Recovered relative error under float64 and float32 evaluation"></a>
+    <a class="highlight-figure image-popup" href="images/highlights/asiacrypt2026.png"><img src="images/highlights/asiacrypt2026.png" alt="Recovered relative error under float64 and float32 evaluation"></a>
     <div class="highlight-body">
     <div class="highlight-venue">Asiacrypt 2026</div>
     <h3><a href="https://link.springer.com/chapter/10.1007/978-3-032-45182-8_18">Finite-Precision Error Analysis of Cryptanalytic Model Extraction</a></h3>
@@ -31,7 +31,7 @@
   </article>
 
   <article class="highlight-card">
-    <a class="highlight-figure" href="https://link.springer.com/chapter/10.1007/978-981-99-8727-6_15"><img src="images/highlights/asiacrypt2023.svg" alt="XOR information between ciphertext words in Speck"></a>
+    <a class="highlight-figure image-popup" href="images/highlights/asiacrypt2023.svg"><img src="images/highlights/asiacrypt2023.svg" alt="XOR information between ciphertext words in Speck"></a>
     <div class="highlight-body">
     <div class="highlight-venue">Asiacrypt 2023</div>
     <h3><a href="https://link.springer.com/chapter/10.1007/978-981-99-8727-6_15">More Insight on Deep Learning-Aided Cryptanalysis</a></h3>
