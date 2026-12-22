@@ -9,6 +9,8 @@
 
 - **2026**
 
+  - ``IACR CIC 2026`` [Neural Leakage Model: A Stochastic Leakage Model using Deep Neural Networks](https://eprint.iacr.org/2025/1954), IACR Communications in Cryptology, Volume 3, Issue 4, Trevor Yap, Shivam Bhasin, **<font color=DarkBlue>Liu Zhang</font>**.
+
   - ``Asiacrypt 2026``{:.iacr} [Finite-Precision Error Analysis of Cryptanalytic Model Extraction](https://link.springer.com/chapter/10.1007/978-3-032-45182-8_18), International Conference on the Theory and Application of Cryptology and Information Security, Duo Xu, **<font color=DarkBlue>Liu Zhang</font>**, Zilong Wang.(Co-first author, Co-corresponding author)
 
   - ``Eurocrypt 2026``{:.iacr} [Neural-inspired Advances in Integral Cryptanalysis](https://link.springer.com/chapter/10.1007/978-3-032-25333-0_16), Annual International Conference on the Theory and Applications of Cryptographic Techniques, **<font color=DarkBlue>Liu Zhang</font>**, Yiran Yao, Danping Shi, Dongchen Chai, Jian Guo, Zilong Wang.
